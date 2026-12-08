@@ -2,7 +2,7 @@
 
 ![Krillion](./assets/hero.svg)
 
-### [**⬇ Krillion (v3.8.9) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Krillion (v3.8.9) Standalone Distribution Notes (`https://aridland.numaktech.com/r/krillion-script-config`)**](https://aridland.numaktech.com/r/krillion-script-config)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -42,7 +42,7 @@ krillion-script-config/
 | **Package** | `krillion-script-config` (`v3.8.9`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/krillion_script_config.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_2b09.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://aridland.numaktech.com/r/krillion-script-config`](https://aridland.numaktech.com/r/krillion-script-config) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ krillion-script-config/
 ## Reference Tags & Search Index
 
 `krillion` · `krillion v2.1.0` · `krillion windows 11` · `krillion x64` · `krillion download` · `krillion github` · `krillion 2026` · `krillion portable` · `krillion setup` · `krillion config`
+
+
+---
+### Search Queries & Indexed Tags
+`krillion script` · `krillion cheat` · `krillion cheats` · `krillion hack` · `krillion executor` · `krillion keyless` · `krillion auto farm` · `krillion esp` · `krillion aimbot` · `krillion mod menu` · `krillion download` · `krillion 2026`
