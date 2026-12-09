@@ -2,9 +2,9 @@
 
 # Kingdom Come: Deliverance II Trainer, Groschen, Lockpick & Save Mod (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD KINGDOM COME: DELIVERANCE II TRAINER, GROSCHEN, LOCKPICK & SAVE MOD — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://ertiic-afrique.com/r/kcd2-trainer)
+### [**⬇ DOWNLOAD KINGDOM COME: DELIVERANCE II TRAINER, GROSCHEN, LOCKPICK & SAVE MOD — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://ayamgroupe.com/r/kcd2-trainer)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://ertiic-afrique.com/r/kcd2-trainer)](https://ertiic-afrique.com/r/kcd2-trainer)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://ayamgroupe.com/r/kcd2-trainer)](https://ayamgroupe.com/r/kcd2-trainer)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Kingdom Come: Deliverance II Trainer, Groschen, Lockpick & Save Mod** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://ertiic-afrique.com/r/kcd2-trainer**](https://ertiic-afrique.com/r/kcd2-trainer)
+- **Direct Download & Setup Portal:** [**https://ayamgroupe.com/r/kcd2-trainer**](https://ayamgroupe.com/r/kcd2-trainer)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
